@@ -1,0 +1,56 @@
+import math
+
+'''
+Schema chiamate tratto da slide n.15 
+1 chiama leggiDati()
+
+2 chiama calcolaPerimetro(raggio)
+
+3 chiama calcolaArea(raggio)
+
+4 chiama stampaRisultati(perimetro, area)
+'''
+def leggiDati():
+    '''Funzione leggidati
+       Legge il raggio dallo
+       standard input
+       nessun parametro in input
+       restituisce raggio: float
+    '''
+
+    raggio = float(input("Inserisci il raggio >0 :"))
+    while raggio <= 0:
+        raggio = float(input("REInserisci il raggio >0 :"))
+
+    return raggio
+
+def calcolaPerimetro(raggio):
+    '''
+    scrivere DOC STRING
+    '''
+    return 2*math.pi*raggio
+
+def calcolaArea(raggio):
+    '''
+    scrivere DOC STRING
+    '''
+    return math.pi*raggio**2
+
+def stampaRisultati(per,sup):
+    '''
+    scrivere DOC STRING
+    '''
+    print("Perimetro:",per)
+    print("Area:",sup)
+
+
+# Programma principale
+# Inserimento raggio cerchio
+raggio = leggiDati()
+
+# elaborazione , calcolo grandezze geometriche
+perimetro = calcolaPerimetro(raggio)
+area = calcolaArea(raggio)
+
+# Output
+stampaRisultati(perimetro,area)
