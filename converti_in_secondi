@@ -1,0 +1,38 @@
+''' 
+Creare una funzione che riceva una quantità di tempo in formato ore, minuti e secondi e la
+restituisca espressa solamente in secondi.
+Creare un programma principale che chieda in input all'utente due quantità di tempo e
+stampi in output quale quantità di tempo è maggiore
+'''
+
+
+
+def leggi_tempi(q1, q2, q3, t1, t2, t3):
+    q1 = int(input("inserisci ora 1: "))
+    q2 = int(input("inserisci minuti 1: "))
+    q3 = int(input("inserisci secondi 1: "))
+
+    t1 = int(input("inserisci ora 2: "))
+    t2 = int(input("inserisci minuto 2: "))
+    t3 = int(input("inserisci secondi 2: "))
+
+    return q1, q2, q3, t1, t2, t3
+
+def converti_in_secondi(t1, t2, t3):
+    # Calcola il totale dei secondi
+    totale_secondi = (t1 * 3600) + (t2 * 60) + t3
+    return totale_secondi
+
+
+def stampaRisultati(totale1, totale2):
+    totale1 = converti_in_secondi(q1, q2, q3)
+    totale2 = converti_in_secondi(t1, t2, t3)
+
+    print("La quantità di tempo in secondi è:", totale1)
+    print("La quantità di tempo in secondi è:", totale2)
+
+totale1 = converti_in_secondi(q1, q2, q3)
+totale2 = converti_in_secondi(t1, t2, t3)
+
+stampaRisultati(totale1, totale2)
+
